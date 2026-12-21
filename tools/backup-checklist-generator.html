@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Backup Checklist Generator — 3-2-1 Rule (Free)</title>
+<meta name="description" content="Free backup checklist generator: pick what you are protecting, backup frequency and retention, and get a printable 3-2-1 checklist with restore-test reminders.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Backup Checklist Generator — 3-2-1 Rule (Free)">
+<meta property="og:description" content="Free backup checklist generator: pick what you are protecting, backup frequency and retention, and get a printable 3-2-1 checklist with restore-test reminders.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav class="nav">
+<a class="brand" href="../index.html">Plain<span>Tools</span></a>
+<a href="../index.html#tools">All tools</a>
+<a href="../index.html#free-pilot">Free pilot</a>
+<a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit $39</a>
+</nav></div></header>
+<main><div class="wrap">
+<span class="tag">Self-hosting</span>
+<h1>Backup checklist generator (3-2-1 rule)</h1>
+<p class="lede">A backup you have never restored is a hope, not a backup. Generate a checklist that covers copies, locations, retention and — the part everyone skips — testing the restore.</p>
+<div class="tool"><section class="panel"><h2>What are you protecting?</h2>
+<label for="what">System / site name</label><input id="what" type="text" value="shop.example.com (VPS)">
+<label for="kind">Type</label><select id="kind"><option value="vps">VPS / self-hosted server</option><option value="site">Website / WordPress</option><option value="biz">Small business files &amp; accounting</option><option value="home">Home computer / family photos</option></select>
+<label for="freq">Backup frequency</label><select id="freq"><option value="daily">Daily</option><option value="weekly">Weekly</option><option value="hourly">Hourly (database) + daily files</option></select>
+<label for="retention">Keep backups for (days)</label><input id="retention" type="number" value="30" step="1" inputmode="decimal">
+<label for="offsite">Off-site copy</label><select id="offsite"><option value="cloud">Cloud storage (different provider)</option><option value="drive">External drive rotated off-site</option><option value="none">None yet — help me fix that</option></select>
+<label for="test">Restore test cadence</label><select id="test"><option value="monthly">Monthly</option><option value="quarterly">Quarterly</option><option value="never">Never tested</option></select>
+</section><section class="panel"><h2>Your checklist</h2>
+<textarea class="out" id="list" aria-label="Generated checklist"></textarea>
+<button class="btn" type="button" onclick="PT.copy('list',this)">Copy checklist</button>
+<button class="btn secondary" type="button" onclick="window.print()">Print</button>
+<p class="hint">Pin it where the work happens. Tick the restore-test line only after a real restore
+into a scratch location — not after a green checkmark in a dashboard.</p>
+</section></div>
+<section><h2>The 3-2-1 rule in one paragraph</h2>
+<p>Keep <strong>3</strong> copies of anything that matters, on <strong>2</strong> different kinds
+of storage, with <strong>1</strong> copy off-site (a different building or a different cloud
+provider). It protects against the three classic losses: a dead disk, a stolen or burned machine,
+and a provider account problem. Add retention — keeping 30 days of versions — and you are also
+covered against the quieter disaster: corruption or ransomware discovered weeks after it started,
+when yesterday's backup is already poisoned.</p></section>
+<section class="cta"><h2>Run your own server? Get the VPS Toolkit — $39 once</h2>
+<p>Scripts and checklists for the boring-but-critical parts of self-hosting: backups that actually
+restore, cost and security audits, and update routines. One-time payment, no subscription.
+Built for people who would rather run their own box than rent another SaaS seat.</p>
+<a class="btn" href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">Get the VPS Toolkit ($39)</a>
+<a class="btn secondary" href="../index.html#free-pilot">Or ask about a free pilot</a></section>
+<section class="faq"><h2>Common questions</h2><details><summary>What is the 3-2-1 backup rule?</summary><p>Three copies of your data, on two different storage types, with one copy off-site. It is the standard minimum for surviving disk failure, theft/fire, and provider problems.</p></details><details><summary>How often should I test a restore?</summary><p>Monthly for business-critical systems, quarterly at minimum for everything else. The test means actually restoring and opening the result, not checking that a backup job reported success.</p></details><details><summary>How long should I keep old backups?</summary><p>Thirty days is a sensible floor. Ransomware and silent corruption are often discovered weeks later; retention shorter than your discovery time means every copy is already bad.</p></details></section>
+<section><h2>Related free tools</h2><ul class="related"><li><a href="../tools/vps-cost-audit.html">VPS cost audit calculator</a><p>What idle and oversized servers cost per year.</p></li><li><a href="../tools/break-even-calculator.html">Break-even calculator</a><p>When a project covers its running costs.</p></li><li><a href="../tools/hourly-rate-calculator.html">Hourly rate calculator</a><p>Value the maintenance hours honestly.</p></li></ul></section>
+</div></main>
+<footer><div class="wrap">
+<nav><a href="../index.html">Home</a><a href="../index.html#tools">All free tools</a>
+<a href="../index.html#free-pilot">Free pilot</a><a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit ($39)</a></nav>
+<p>Estimates only — fees, rates and rules change, so check the current numbers with the platform
+or provider before you decide. Nothing you type here leaves your browser: every calculator on
+this site runs locally, with no account and no tracking of your inputs. Not affiliated with
+Turo, eBay, Etsy or any other platform named on these pages.</p>
+</div></footer>
+<script src="../assets/tools.js"></script>
+<script>
+
+function calc(){
+  var kind={vps:'VPS / self-hosted server',site:'Website',biz:'Business files',home:'Home computer'}[PT.val('kind')];
+  var freq={daily:'Daily',weekly:'Weekly',hourly:'Hourly database + daily files'}[PT.val('freq')];
+  var off={cloud:'Cloud storage with a DIFFERENT provider than the original',
+           drive:'External drive stored off-site (rotate two drives)',
+           none:'URGENT: set up an off-site copy this week'}[PT.val('offsite')];
+  var test={monthly:'Monthly',quarterly:'Quarterly',never:'Schedule the first test THIS WEEK'}[PT.val('test')];
+  var L=[];
+  L.push('BACKUP CHECKLIST — '+PT.val('what')+' ('+kind+')','');
+  L.push('[ ] 3 copies exist: original + local backup + off-site backup');
+  L.push('[ ] 2 storage types (e.g. server disk + object storage / external drive)');
+  L.push('[ ] 1 off-site copy: '+off);
+  L.push('[ ] Schedule: '+freq+', automatic — not dependent on memory');
+  L.push('[ ] Retention: keep '+PT.num('retention')+' days of versions (protects against late-discovered corruption)');
+  L.push('[ ] Backups are encrypted or access-controlled, with credentials stored separately');
+  L.push('[ ] Failure alerts ON: a failed backup notifies a human the same day');
+  L.push('[ ] Restore test: '+test+' — restore into a scratch location and open the result');
+  L.push('[ ] Restore runbook written down: where backups live, keys, order of steps, who can do it');
+  L.push('[ ] After any big change (migration, upgrade): fresh backup + one restore test');
+  L.push('');
+  L.push('Rule of thumb: if losing this system would cost more than a day of work,');
+  L.push('the restore test is not optional.');
+  document.getElementById('list').value=L.join('\n');
+}
+PT.live(calc);
+
+</script>
+</body>
+</html>

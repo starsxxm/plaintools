@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VPS Cost Audit Calculator — Idle Server Waste (Free)</title>
+<meta name="description" content="Free VPS cost audit: enter your servers, monthly costs, idle boxes and downgrade candidates to see yearly spend, waste, and realistic savings from right-sizing.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VPS Cost Audit Calculator — Idle Server Waste (Free)">
+<meta property="og:description" content="Free VPS cost audit: enter your servers, monthly costs, idle boxes and downgrade candidates to see yearly spend, waste, and realistic savings from right-sizing.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav class="nav">
+<a class="brand" href="../index.html">Plain<span>Tools</span></a>
+<a href="../index.html#tools">All tools</a>
+<a href="../index.html#free-pilot">Free pilot</a>
+<a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit $39</a>
+</nav></div></header>
+<main><div class="wrap">
+<span class="tag">Self-hosting</span>
+<h1>VPS cost audit: what your idle servers cost you</h1>
+<p class="lede">Servers are easy to spin up and easy to forget. Count what you actually run, mark the idle and oversized ones, and see the yearly bill for doing nothing.</p>
+<div class="tool"><section class="panel"><h2>Your fleet</h2>
+<label for="servers">Number of VPS / cloud servers</label><input id="servers" type="number" value="6" step="1" inputmode="decimal">
+<label for="avg">Average cost per server ($/month)</label><input id="avg" type="number" value="18" step="any" inputmode="decimal">
+<label for="idle">Idle or forgotten servers</label><input id="idle" type="number" value="1" step="1" inputmode="decimal"><div class="hint">Test boxes, old projects, &#x27;temporary&#x27; servers from 2023.</div>
+<label for="idleavg">Average cost of idle servers ($/month)</label><input id="idleavg" type="number" value="12" step="any" inputmode="decimal">
+<label for="down">Servers that could downgrade a tier</label><input id="down" type="number" value="2" step="1" inputmode="decimal">
+<label for="downsave">Saving per downgrade ($/month)</label><input id="downsave" type="number" value="8" step="any" inputmode="decimal">
+<label for="annual">Annual-billing discount available (%)</label><input id="annual" type="number" value="15" step="1" inputmode="decimal"><div class="hint">Many providers give 10–20% for yearly payment.</div>
+<label for="backups">Paid backup / snapshot add-ons ($/month)</label><input id="backups" type="number" value="9" step="any" inputmode="decimal">
+</section><section class="panel"><h2>The audit</h2>
+<div class="big" id="save">—</div>
+<table><tr><td>Current yearly spend</td><td id="r-now">—</td></tr><tr><td>Idle servers, per year</td><td id="r-idle">—</td></tr><tr><td>Downgrade savings, per year</td><td id="r-down">—</td></tr><tr><td>Annual-billing savings, per year</td><td id="r-annual">—</td></tr><tr class="total"><td>Realistic yearly saving</td><td id="r-save">—</td></tr><tr><td>New yearly spend</td><td id="r-new">—</td></tr><tr><td>Saving as share of spend</td><td id="r-share">—</td></tr></table>
+<p class="hint" id="verdict"></p>
+</section></div>
+<section><h2>How to run a 20-minute server audit</h2>
+<p>List every server from every provider — the forgotten ones are never in the dashboard you check
+daily. For each: what runs on it, who would notice if it vanished, and when its backup last
+restored successfully. Delete or snapshot-and-delete the idle ones, downgrade anything running
+under ~30% CPU and memory for a month, and move keepers to annual billing only after you are sure
+they are keepers. Then write the list down somewhere you will see it quarterly; an audit you do
+once decays within a year.</p></section>
+<section class="cta"><h2>Run your own server? Get the VPS Toolkit — $39 once</h2>
+<p>Scripts and checklists for the boring-but-critical parts of self-hosting: backups that actually
+restore, cost and security audits, and update routines. One-time payment, no subscription.
+Built for people who would rather run their own box than rent another SaaS seat.</p>
+<a class="btn" href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">Get the VPS Toolkit ($39)</a>
+<a class="btn secondary" href="../index.html#free-pilot">Or ask about a free pilot</a></section>
+<section class="faq"><h2>Common questions</h2><details><summary>How do I know if a server is oversized?</summary><p>Check a month of CPU and memory graphs. If peaks stay under roughly 30–40% of the plan, a tier down usually works — test during your busiest hour, not the quietest.</p></details><details><summary>Is annual billing always worth it?</summary><p>Only for servers you are confident will run the full year. The discount is real, but it converts a cancellable cost into a sunk one — audit first, commit second.</p></details><details><summary>What should I do before deleting an idle server?</summary><p>Take a snapshot or full backup, note what was on it and where DNS points, then delete. Keep the snapshot for one billing cycle in case something silently depended on it.</p></details></section>
+<section><h2>Related free tools</h2><ul class="related"><li><a href="../tools/backup-checklist-generator.html">Backup checklist generator</a><p>A restore-tested backup routine in one page.</p></li><li><a href="../tools/break-even-calculator.html">Break-even calculator</a><p>When a side project covers its server bill.</p></li><li><a href="../tools/hourly-rate-calculator.html">Hourly rate calculator</a><p>Price the hours you spend maintaining it all.</p></li></ul></section>
+</div></main>
+<footer><div class="wrap">
+<nav><a href="../index.html">Home</a><a href="../index.html#tools">All free tools</a>
+<a href="../index.html#free-pilot">Free pilot</a><a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit ($39)</a></nav>
+<p>Estimates only — fees, rates and rules change, so check the current numbers with the platform
+or provider before you decide. Nothing you type here leaves your browser: every calculator on
+this site runs locally, with no account and no tracking of your inputs. Not affiliated with
+Turo, eBay, Etsy or any other platform named on these pages.</p>
+</div></footer>
+<script src="../assets/tools.js"></script>
+<script>
+
+function calc(){
+  var now=(PT.num('servers')*PT.num('avg')+PT.num('backups'))*12;
+  var idle=PT.num('idle')*PT.num('idleavg')*12;
+  var down=PT.num('down')*PT.num('downsave')*12;
+  var afterCuts=Math.max(0,now-idle-down);
+  var annual=afterCuts*PT.num('annual')/100;
+  var save=idle+down+annual;
+  document.getElementById('save').innerHTML=PT.money(save)+' <small>/ year saved</small>';
+  PT.cls('save',save>0);
+  PT.set('r-now',PT.money(now)); PT.set('r-idle',PT.money(idle));
+  PT.set('r-down',PT.money(down)); PT.set('r-annual',PT.money(annual));
+  PT.set('r-save',PT.money(save)); PT.set('r-new',PT.money(now-save));
+  PT.set('r-share',now>0?PT.pct(save/now*100):'—');
+  PT.set('verdict', save>0
+    ? 'That is real money for an afternoon of housekeeping. Snapshot before you delete — one restore test is worth a year of assumptions.'
+    : 'A lean fleet. Keep it that way with a quarterly list-and-review habit.');
+}
+PT.live(calc);
+
+</script>
+</body>
+</html>

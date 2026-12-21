@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turo Profit Calculator — True Profit Per Car (Free)</title>
+<meta name="description" content="Free Turo profit calculator for hosts: subtract loan, insurance, cleaning, maintenance and mileage wear from host earnings to see real monthly profit and break-even rental days.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Turo Profit Calculator — True Profit Per Car (Free)">
+<meta property="og:description" content="Free Turo profit calculator for hosts: subtract loan, insurance, cleaning, maintenance and mileage wear from host earnings to see real monthly profit and break-even rental days.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav class="nav">
+<a class="brand" href="../index.html">Plain<span>Tools</span></a>
+<a href="../index.html#tools">All tools</a>
+<a href="../index.html#free-pilot">Free pilot</a>
+<a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit $39</a>
+</nav></div></header>
+<main><div class="wrap">
+<span class="tag">Turo hosts</span>
+<h1>Turo profit calculator: what one car really earns</h1>
+<p class="lede">The host dashboard shows earnings, not profit. Enter one car&#x27;s month and see what is left after the loan, insurance, cleaning, repairs and the miles your guests put on it.</p>
+<div class="tool"><section class="panel"><h2>One car, one month</h2>
+<label for="earn">Host earnings for the month ($)</label><input id="earn" type="number" value="1150" step="any" inputmode="decimal"><div class="hint">What Turo paid you, after their cut.</div>
+<label for="days">Days rented</label><input id="days" type="number" value="18" step="any" inputmode="decimal">
+<label for="trips">Trips</label><input id="trips" type="number" value="7" step="any" inputmode="decimal">
+<label for="loan">Loan / lease payment ($/month)</label><input id="loan" type="number" value="420" step="any" inputmode="decimal">
+<label for="ins">Insurance ($/month)</label><input id="ins" type="number" value="165" step="any" inputmode="decimal">
+<label for="clean">Cleaning cost per trip ($)</label><input id="clean" type="number" value="18" step="any" inputmode="decimal"><div class="hint">Your time counts too — price it.</div>
+<label for="maint">Maintenance &amp; repairs ($/month avg)</label><input id="maint" type="number" value="85" step="any" inputmode="decimal">
+<label for="miles">Guest miles this month</label><input id="miles" type="number" value="1400" step="any" inputmode="decimal">
+<label for="permile">Wear &amp; depreciation per mile ($)</label><input id="permile" type="number" value="0.18" step="0.01" inputmode="decimal"><div class="hint">Tires, brakes, value loss. $0.15–$0.30 is typical.</div>
+<label for="other">Parking, tolls, supplies ($/month)</label><input id="other" type="number" value="35" step="any" inputmode="decimal">
+</section><section class="panel"><h2>True profit</h2>
+<div class="big" id="profit">—</div>
+<table><tr><td>Earnings</td><td id="r-earn">—</td></tr><tr><td>Loan + insurance</td><td id="r-fixed">—</td></tr><tr><td>Cleaning</td><td id="r-clean">—</td></tr><tr><td>Maintenance</td><td id="r-maint">—</td></tr><tr><td>Mileage wear</td><td id="r-wear">—</td></tr><tr><td>Other</td><td id="r-other">—</td></tr><tr class="total"><td>True monthly profit</td><td id="r-profit">—</td></tr><tr><td>Profit per rented day</td><td id="r-perday">—</td></tr><tr><td>Profit margin</td><td id="r-margin">—</td></tr><tr><td>Break-even rented days / month</td><td id="r-be">—</td></tr></table>
+<p class="hint" id="verdict"></p>
+</section></div>
+<section><h2>Why Turo profit is usually lower than it looks</h2>
+<p>Three costs hide from most hosts. First, depreciation: every guest mile moves the car closer to
+tires, brakes and a lower resale price, yet it never appears in the app. Second, your own labor —
+cleaning, delivery, messaging and claim paperwork are real hours. Third, fixed costs run whether
+the car rents 8 days or 22. The break-even line above tells you how many rented days the car needs
+before it earns a cent; if your market cannot deliver that many days at your price, the car — not
+your effort — is the problem.</p></section>
+<section class="cta"><h2>Want this done for your whole list, not one row at a time?</h2>
+<p>These calculators handle one case. The real time sink is the spreadsheet behind it — every
+customer, car, dish or listing. We run small free pilots: you send an anonymized file
+(names and account numbers removed), we return the finished table within 48 hours, and you tell
+us honestly whether it was useful. No subscription pitch, no obligation.</p>
+<a class="btn" href="../index.html#free-pilot">See how the free pilot works</a>
+<a class="btn secondary" href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">Self-hosting? VPS Toolkit — $39</a></section>
+<section class="faq"><h2>Common questions</h2><details><summary>What depreciation per mile should a Turo host use?</summary><p>A common planning range is $0.15–$0.30 per mile depending on the car&#x27;s value and tire/brake costs. Older economy cars sit at the low end; newer or premium cars at the high end.</p></details><details><summary>Does this include Turo&#x27;s protection plan cut?</summary><p>Enter host earnings after Turo&#x27;s cut (what actually landed in your account), so the plan percentage is already accounted for.</p></details><details><summary>How many days a month does a car need to rent?</summary><p>That is exactly the break-even line in the result. If break-even is above what your market realistically delivers (often 15–20 days), the car&#x27;s payment is too high for its rental rate.</p></details></section>
+<section><h2>Related free tools</h2><ul class="related"><li><a href="../tools/break-even-calculator.html">Break-even calculator</a><p>Fixed costs vs. contribution per sale, any business.</p></li><li><a href="../tools/vps-cost-audit.html">VPS cost audit</a><p>The same true-cost thinking for your servers.</p></li><li><a href="../tools/ebay-fee-calculator.html">eBay fee calculator</a><p>True profit per sale after every fee.</p></li></ul></section>
+</div></main>
+<footer><div class="wrap">
+<nav><a href="../index.html">Home</a><a href="../index.html#tools">All free tools</a>
+<a href="../index.html#free-pilot">Free pilot</a><a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit ($39)</a></nav>
+<p>Estimates only — fees, rates and rules change, so check the current numbers with the platform
+or provider before you decide. Nothing you type here leaves your browser: every calculator on
+this site runs locally, with no account and no tracking of your inputs. Not affiliated with
+Turo, eBay, Etsy or any other platform named on these pages.</p>
+</div></footer>
+<script src="../assets/tools.js"></script>
+<script>
+
+function calc(){
+  var earn=PT.num('earn'),days=PT.num('days'),trips=PT.num('trips');
+  var fixed=PT.num('loan')+PT.num('ins'), clean=PT.num('clean')*trips;
+  var wear=PT.num('miles')*PT.num('permile');
+  var total=fixed+clean+PT.num('maint')+wear+PT.num('other');
+  var profit=earn-total;
+  PT.set('profit',PT.money(profit)+' <small>/ month</small>');
+  document.getElementById('profit').innerHTML=PT.money(profit)+' <small>/ month</small>';
+  PT.cls('profit',profit>=0);
+  PT.set('r-earn',PT.money(earn)); PT.set('r-fixed','-'+PT.money(fixed));
+  PT.set('r-clean','-'+PT.money(clean)); PT.set('r-maint','-'+PT.money(PT.num('maint')));
+  PT.set('r-wear','-'+PT.money(wear)); PT.set('r-other','-'+PT.money(PT.num('other')));
+  PT.set('r-profit',PT.money(profit));
+  PT.set('r-perday',days>0?PT.money(profit/days):'—');
+  PT.set('r-margin',earn>0?PT.pct(profit/earn*100):'—');
+  var perDay=days>0?earn/days:0;
+  var variablePerDay=days>0?(clean+wear)/days:0;
+  var contrib=perDay-variablePerDay;
+  var fixedAll=fixed+PT.num('maint')+PT.num('other');
+  PT.set('r-be',contrib>0?Math.ceil(fixedAll/contrib)+' days':'never at this rate');
+  PT.set('verdict', profit>=0
+    ? 'This car clears its real costs. Check the margin: under 15% leaves little room for one bad claim or a slow month.'
+    : 'This car loses money once wear and fixed costs count. Options: raise the daily price, cut cleaning cost per trip, or sell the car before the next repair bill.');
+}
+PT.live(calc);
+
+</script>
+</body>
+</html>

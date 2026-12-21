@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>eBay Fee Calculator — Net Profit Per Sale (Free)</title>
+<meta name="description" content="Free eBay fee calculator: enter sale price, shipping and item cost to see final value fees, per-order fees, promoted listing cost and your true net profit and margin.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="eBay Fee Calculator — Net Profit Per Sale (Free)">
+<meta property="og:description" content="Free eBay fee calculator: enter sale price, shipping and item cost to see final value fees, per-order fees, promoted listing cost and your true net profit and margin.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav class="nav">
+<a class="brand" href="../index.html">Plain<span>Tools</span></a>
+<a href="../index.html#tools">All tools</a>
+<a href="../index.html#free-pilot">Free pilot</a>
+<a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit $39</a>
+</nav></div></header>
+<main><div class="wrap">
+<span class="tag">eBay sellers</span>
+<h1>eBay fee calculator: what you actually keep</h1>
+<p class="lede">The sale price is not your profit. Fees apply to shipping too, promoted listings take another slice, and the box is not free. Run the numbers before you list, not after you ship.</p>
+<div class="tool"><section class="panel"><h2>The sale</h2>
+<label for="price">Item sale price ($)</label><input id="price" type="number" value="64.99" step="0.01" inputmode="decimal">
+<label for="shipchg">Shipping charged to buyer ($)</label><input id="shipchg" type="number" value="7.99" step="0.01" inputmode="decimal">
+<label for="shipcost">Your actual shipping cost ($)</label><input id="shipcost" type="number" value="9.4" step="0.01" inputmode="decimal"><div class="hint">Label + box + packing material.</div>
+<label for="cost">Item cost ($)</label><input id="cost" type="number" value="22.0" step="0.01" inputmode="decimal">
+<label for="cat">Category fee rate</label><select id="cat"><option value="13.25">Most categories — 13.25%</option><option value="12.35">Some categories — 12.35%</option><option value="6.35">Guitars / heavy equipment style — 6.35%</option><option value="15">Higher-fee categories — 15%</option></select><div class="hint">Final value fee on price + shipping. Rates change — check eBay&#x27;s current fee page for your category.</div>
+<label for="perorder">Per-order fee ($)</label><input id="perorder" type="number" value="0.4" step="0.01" inputmode="decimal"><div class="hint">Typically $0.30–$0.40 depending on order total.</div>
+<label for="promo">Promoted listings rate (%)</label><input id="promo" type="number" value="0" step="0.1" inputmode="decimal"><div class="hint">0 if you do not promote. Charged on the same total.</div>
+</section><section class="panel"><h2>What you keep</h2>
+<div class="big" id="net">—</div>
+<table><tr><td>Buyer pays (item + shipping)</td><td id="r-total">—</td></tr><tr><td>Final value fee</td><td id="r-fvf">—</td></tr><tr><td>Per-order fee</td><td id="r-po">—</td></tr><tr><td>Promoted listing fee</td><td id="r-promo">—</td></tr><tr><td>Shipping you pay</td><td id="r-ship">—</td></tr><tr><td>Item cost</td><td id="r-cost">—</td></tr><tr class="total"><td>Net profit</td><td id="r-net">—</td></tr><tr><td>Margin on item price</td><td id="r-margin">—</td></tr><tr><td>Break-even item price</td><td id="r-be">—</td></tr></table>
+<p class="hint" id="verdict"></p>
+</section></div>
+<section><h2>The two fees sellers forget</h2>
+<p>First, the final value fee is charged on the <em>total</em> — item price plus shipping charged
+to the buyer — so “free shipping” does not dodge it; it just moves the number. Second, promoted
+listing fees stack on top of the same total, so a 10% promotion on a 13.25% category means 23.25%
+of everything the buyer pays goes to fees before you have bought a box. Price from the break-even
+line up, and check your death pile against it: items that cannot clear break-even at a realistic
+price are donations, not inventory.</p></section>
+<section class="cta"><h2>Want this done for your whole list, not one row at a time?</h2>
+<p>These calculators handle one case. The real time sink is the spreadsheet behind it — every
+customer, car, dish or listing. We run small free pilots: you send an anonymized file
+(names and account numbers removed), we return the finished table within 48 hours, and you tell
+us honestly whether it was useful. No subscription pitch, no obligation.</p>
+<a class="btn" href="../index.html#free-pilot">See how the free pilot works</a>
+<a class="btn secondary" href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">Self-hosting? VPS Toolkit — $39</a></section>
+<section class="faq"><h2>Common questions</h2><details><summary>Does eBay charge fees on shipping?</summary><p>Yes. The final value fee applies to the total amount of the sale, including shipping charged to the buyer and sales tax collected. That is why the calculator fees the combined total.</p></details><details><summary>Are payment processing fees extra?</summary><p>For most sellers, payment processing is included in the final value fee rather than charged separately. The per-order fixed fee is separate and included above.</p></details><details><summary>What category rate should I pick?</summary><p>Most categories sit around 13.25% at the time of writing, but rates vary by category and change over time. Check eBay&#x27;s current selling fees page and pick the closest rate — or treat the result as an estimate.</p></details></section>
+<section><h2>Related free tools</h2><ul class="related"><li><a href="../tools/etsy-fee-calculator.html">Etsy fee calculator</a><p>The same true-profit math for Etsy shops.</p></li><li><a href="../tools/turo-profit-calculator.html">Turo profit calculator</a><p>True profit per car, after every cost.</p></li><li><a href="../tools/break-even-calculator.html">Break-even calculator</a><p>How many sales cover your fixed costs.</p></li></ul></section>
+</div></main>
+<footer><div class="wrap">
+<nav><a href="../index.html">Home</a><a href="../index.html#tools">All free tools</a>
+<a href="../index.html#free-pilot">Free pilot</a><a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit ($39)</a></nav>
+<p>Estimates only — fees, rates and rules change, so check the current numbers with the platform
+or provider before you decide. Nothing you type here leaves your browser: every calculator on
+this site runs locally, with no account and no tracking of your inputs. Not affiliated with
+Turo, eBay, Etsy or any other platform named on these pages.</p>
+</div></footer>
+<script src="../assets/tools.js"></script>
+<script>
+
+function calc(){
+  var price=PT.num('price'), shipChg=PT.num('shipchg'), total=price+shipChg;
+  var rate=parseFloat(PT.val('cat'))/100, promo=PT.num('promo')/100;
+  var fvf=total*rate, promoFee=total*promo, po=PT.num('perorder');
+  var net=total-fvf-promoFee-po-PT.num('shipcost')-PT.num('cost');
+  document.getElementById('net').innerHTML=PT.money(net)+' <small>net profit</small>';
+  PT.cls('net',net>=0);
+  PT.set('r-total',PT.money(total)); PT.set('r-fvf','-'+PT.money(fvf));
+  PT.set('r-po','-'+PT.money(po)); PT.set('r-promo','-'+PT.money(promoFee));
+  PT.set('r-ship','-'+PT.money(PT.num('shipcost'))); PT.set('r-cost','-'+PT.money(PT.num('cost')));
+  PT.set('r-net',PT.money(net));
+  PT.set('r-margin',price>0?PT.pct(net/price*100):'—');
+  var keep=1-rate-promo;
+  var beTotal=keep>0?(po+PT.num('shipcost')+PT.num('cost'))/keep:0;
+  PT.set('r-be',PT.money(Math.max(0,beTotal-shipChg)));
+  PT.set('verdict', net>=0
+    ? 'Profitable at this price. If it will sit for months, remember the shelf space and cash tied up in it are costs too.'
+    : 'This sale loses money. Raise the price, cut shipping cost, drop the promotion — or do not list it.');
+}
+PT.live(calc);
+
+</script>
+</body>
+</html>

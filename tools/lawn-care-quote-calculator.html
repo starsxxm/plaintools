@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lawn Care Quote Calculator — Price Per Visit (Free)</title>
+<meta name="description" content="Free lawn care quote calculator: enter lawn size, visits per month, trimming and drive time to get a per-visit price, monthly rate, and revenue per route hour.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lawn Care Quote Calculator — Price Per Visit (Free)">
+<meta property="og:description" content="Free lawn care quote calculator: enter lawn size, visits per month, trimming and drive time to get a per-visit price, monthly rate, and revenue per route hour.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav class="nav">
+<a class="brand" href="../index.html">Plain<span>Tools</span></a>
+<a href="../index.html#tools">All tools</a>
+<a href="../index.html#free-pilot">Free pilot</a>
+<a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit $39</a>
+</nav></div></header>
+<main><div class="wrap">
+<span class="tag">Lawn care</span>
+<h1>Lawn care quote calculator</h1>
+<p class="lede">Underpricing by $10 a visit feels harmless until it is 60 lawns × 30 weeks. Quote from size, frequency and drive time — then check what the route hour actually earns.</p>
+<div class="tool"><section class="panel"><h2>The lawn</h2>
+<label for="sqft">Lawn size (sq ft)</label><input id="sqft" type="number" value="6500" step="100" inputmode="decimal"><div class="hint">Typical suburban lawn: 5,000–10,000 sq ft.</div>
+<label for="base">Base rate per 1,000 sq ft, per visit ($)</label><input id="base" type="number" value="6.5" step="0.25" inputmode="decimal"><div class="hint">Adjust to your market; $5–$9 is a common band.</div>
+<label for="visits">Visits per month</label><input id="visits" type="number" value="4" step="1" inputmode="decimal">
+<label for="trim">Edging / trimming add-on per visit ($)</label><input id="trim" type="number" value="8" step="any" inputmode="decimal">
+<label for="fert">Fertilizer / extras per month ($)</label><input id="fert" type="number" value="0" step="any" inputmode="decimal">
+<label for="minutes">Minutes on site per visit</label><input id="minutes" type="number" value="38" step="1" inputmode="decimal">
+<label for="drive">Drive minutes per visit (share of route)</label><input id="drive" type="number" value="12" step="1" inputmode="decimal">
+<label for="costhr">Crew + fuel + equipment cost ($/hour)</label><input id="costhr" type="number" value="42" step="any" inputmode="decimal">
+</section><section class="panel"><h2>The quote</h2>
+<div class="big" id="pervisit">—</div>
+<table><tr><td>Mowing per visit</td><td id="r-mow">—</td></tr><tr><td>With trimming</td><td id="r-visit">—</td></tr><tr class="total"><td>Monthly rate to quote</td><td id="r-month">—</td></tr><tr><td>Season (7 months)</td><td id="r-season">—</td></tr><tr><td>Time per visit incl. drive</td><td id="r-time">—</td></tr><tr><td>Cost per visit</td><td id="r-cost">—</td></tr><tr><td>Margin per visit</td><td id="r-margin">—</td></tr><tr><td>Revenue per route hour</td><td id="r-hour">—</td></tr></table>
+<p class="hint" id="verdict"></p>
+</section></div>
+<section><h2>Quote the route, not just the lawn</h2>
+<p>Two identical lawns can be worth very different money: one sits between three existing
+customers, the other is a 25-minute detour. Drive time is the silent margin killer in every route
+business — pool service, cleaning, lawn care alike. If revenue per route hour is below your cost
+per hour plus a healthy margin, the fix is rarely working faster; it is pricing the detour,
+clustering the route, or politely declining the outlier.</p></section>
+<section class="cta"><h2>Want this done for your whole list, not one row at a time?</h2>
+<p>These calculators handle one case. The real time sink is the spreadsheet behind it — every
+customer, car, dish or listing. We run small free pilots: you send an anonymized file
+(names and account numbers removed), we return the finished table within 48 hours, and you tell
+us honestly whether it was useful. No subscription pitch, no obligation.</p>
+<a class="btn" href="../index.html#free-pilot">See how the free pilot works</a>
+<a class="btn secondary" href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">Self-hosting? VPS Toolkit — $39</a></section>
+<section class="faq"><h2>Common questions</h2><details><summary>How much should I charge to mow a lawn?</summary><p>It depends on market, size and frequency, but many operators land around $45–$75 per visit for a typical suburban lawn. Price from your costs and route density, not from a competitor&#x27;s flyer.</p></details><details><summary>Should I charge monthly or per visit?</summary><p>Monthly flat rates smooth cash flow and reduce skipped-visit arguments in slow-growth weeks. Just make sure the monthly number is built from a per-visit price that already covers drive time.</p></details><details><summary>How do I handle lawns far from my route?</summary><p>Add a trip fee, require a minimum monthly plan, or decline. A single outlier lawn can quietly consume the margin of three clustered ones.</p></details></section>
+<section><h2>Related free tools</h2><ul class="related"><li><a href="../tools/pool-price-increase-letter.html">Pool price increase letter</a><p>Raise route prices without losing good customers.</p></li><li><a href="../tools/break-even-calculator.html">Break-even calculator</a><p>Customers needed to cover fixed costs.</p></li><li><a href="../tools/hourly-rate-calculator.html">Hourly rate calculator</a><p>Work backwards from target income.</p></li></ul></section>
+</div></main>
+<footer><div class="wrap">
+<nav><a href="../index.html">Home</a><a href="../index.html#tools">All free tools</a>
+<a href="../index.html#free-pilot">Free pilot</a><a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit ($39)</a></nav>
+<p>Estimates only — fees, rates and rules change, so check the current numbers with the platform
+or provider before you decide. Nothing you type here leaves your browser: every calculator on
+this site runs locally, with no account and no tracking of your inputs. Not affiliated with
+Turo, eBay, Etsy or any other platform named on these pages.</p>
+</div></footer>
+<script src="../assets/tools.js"></script>
+<script>
+
+function calc(){
+  var mow=PT.num('sqft')/1000*PT.num('base');
+  var visit=mow+PT.num('trim');
+  var month=visit*PT.num('visits')+PT.num('fert');
+  var mins=PT.num('minutes')+PT.num('drive');
+  var cost=mins/60*PT.num('costhr');
+  document.getElementById('pervisit').innerHTML=PT.money(visit)+' <small>per visit</small>';
+  PT.cls('pervisit',visit>cost);
+  PT.set('r-mow',PT.money(mow)); PT.set('r-visit',PT.money(visit));
+  PT.set('r-month',PT.money(month)); PT.set('r-season',PT.money(month*7));
+  PT.set('r-time',mins+' min'); PT.set('r-cost',PT.money(cost));
+  PT.set('r-margin',PT.money(visit-cost)+' ('+PT.pct(visit>0?(visit-cost)/visit*100:0)+')');
+  PT.set('r-hour',mins>0?PT.money(visit/(mins/60)):'—');
+  PT.set('verdict', visit>cost
+    ? 'This quote clears its route cost. Compare revenue per route hour across customers — the bottom five are your raise-or-replace list.'
+    : 'This quote loses money once drive time counts. Raise the per-visit price, charge a trip fee, or pass on the lawn.');
+}
+PT.live(calc);
+
+</script>
+</body>
+</html>

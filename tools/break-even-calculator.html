@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Break-Even Calculator for Small Business (Free)</title>
+<meta name="description" content="Free break-even calculator: fixed costs, price and variable cost per unit in — break-even units, break-even revenue, margin of safety and profit at your current volume out.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Break-Even Calculator for Small Business (Free)">
+<meta property="og:description" content="Free break-even calculator: fixed costs, price and variable cost per unit in — break-even units, break-even revenue, margin of safety and profit at your current volume out.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav class="nav">
+<a class="brand" href="../index.html">Plain<span>Tools</span></a>
+<a href="../index.html#tools">All tools</a>
+<a href="../index.html#free-pilot">Free pilot</a>
+<a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit $39</a>
+</nav></div></header>
+<main><div class="wrap">
+<span class="tag">Any business</span>
+<h1>Break-even calculator</h1>
+<p class="lede">How many sales, jobs or customers does it take before the month stops losing money? Three numbers answer it — if the variable cost is honest.</p>
+<div class="tool"><section class="panel"><h2>Your numbers (monthly)</h2>
+<label for="fixed">Fixed costs ($/month)</label><input id="fixed" type="number" value="4200" step="50" inputmode="decimal"><div class="hint">Rent, insurance, software, base payroll — paid even at zero sales.</div>
+<label for="price">Price per unit / job / customer ($)</label><input id="price" type="number" value="145" step="any" inputmode="decimal">
+<label for="variable">Variable cost per unit ($)</label><input id="variable" type="number" value="58" step="any" inputmode="decimal"><div class="hint">Materials, fees, per-job labor — costs that only happen when you sell.</div>
+<label for="units">Units you sell now (per month)</label><input id="units" type="number" value="52" step="1" inputmode="decimal">
+</section><section class="panel"><h2>Break-even point</h2>
+<div class="big" id="be">—</div>
+<table><tr><td>Contribution per unit</td><td id="r-contrib">—</td></tr><tr><td>Contribution margin</td><td id="r-cm">—</td></tr><tr class="total"><td>Break-even units / month</td><td id="r-be">—</td></tr><tr><td>Break-even revenue / month</td><td id="r-berev">—</td></tr><tr><td>Profit at current volume</td><td id="r-profit">—</td></tr><tr><td>Margin of safety</td><td id="r-mos">—</td></tr></table>
+<p class="hint" id="verdict"></p>
+</section></div>
+<section><h2>Using break-even like an owner</h2>
+<p>Break-even is a decision tool, not a report. Hiring? Add the salary to fixed costs and see how
+many extra units the hire must create. Discounting 10%? Watch break-even units jump — price cuts
+are paid for in volume you may not have. The margin of safety says how far sales can fall before
+the month goes red; under 10% means one bad week decides your month, which argues for lower fixed
+costs or a fatter contribution per unit before chasing growth.</p></section>
+<section class="cta"><h2>Want this done for your whole list, not one row at a time?</h2>
+<p>These calculators handle one case. The real time sink is the spreadsheet behind it — every
+customer, car, dish or listing. We run small free pilots: you send an anonymized file
+(names and account numbers removed), we return the finished table within 48 hours, and you tell
+us honestly whether it was useful. No subscription pitch, no obligation.</p>
+<a class="btn" href="../index.html#free-pilot">See how the free pilot works</a>
+<a class="btn secondary" href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">Self-hosting? VPS Toolkit — $39</a></section>
+<section class="faq"><h2>Common questions</h2><details><summary>What counts as a fixed cost?</summary><p>Costs you pay even at zero sales: rent, insurance, software subscriptions, base salaries, loan payments. If it scales with each sale, it is variable instead.</p></details><details><summary>What is contribution margin?</summary><p>Price minus variable cost per unit — the amount each sale contributes toward fixed costs, then profit. Break-even units = fixed costs ÷ contribution per unit.</p></details><details><summary>How can I lower my break-even point?</summary><p>Raise price, cut variable cost per unit, or cut fixed costs. Price and variable cost usually move fastest; fixed-cost cuts (leases, headcount) are slower but more durable.</p></details></section>
+<section><h2>Related free tools</h2><ul class="related"><li><a href="../tools/turo-profit-calculator.html">Turo profit calculator</a><p>Break-even rental days for one car.</p></li><li><a href="../tools/restaurant-menu-cost-calculator.html">Menu food cost calculator</a><p>Cost a dish before you price it.</p></li><li><a href="../tools/hourly-rate-calculator.html">Hourly rate calculator</a><p>Your personal break-even, as a rate.</p></li></ul></section>
+</div></main>
+<footer><div class="wrap">
+<nav><a href="../index.html">Home</a><a href="../index.html#tools">All free tools</a>
+<a href="../index.html#free-pilot">Free pilot</a><a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit ($39)</a></nav>
+<p>Estimates only — fees, rates and rules change, so check the current numbers with the platform
+or provider before you decide. Nothing you type here leaves your browser: every calculator on
+this site runs locally, with no account and no tracking of your inputs. Not affiliated with
+Turo, eBay, Etsy or any other platform named on these pages.</p>
+</div></footer>
+<script src="../assets/tools.js"></script>
+<script>
+
+function calc(){
+  var fixed=PT.num('fixed'), price=PT.num('price'), variable=PT.num('variable');
+  var contrib=price-variable;
+  var be=contrib>0?fixed/contrib:0;
+  var profit=contrib*PT.num('units')-fixed;
+  document.getElementById('be').innerHTML=(contrib>0?Math.ceil(be):'—')+' <small>units / month</small>';
+  PT.cls('be',profit>=0);
+  PT.set('r-contrib',PT.money(contrib));
+  PT.set('r-cm',price>0?PT.pct(contrib/price*100):'—');
+  PT.set('r-be',contrib>0?Math.ceil(be)+' units':'never — price below variable cost');
+  PT.set('r-berev',PT.money(be*price));
+  PT.set('r-profit',PT.money(profit));
+  PT.set('r-mos',PT.num('units')>0?PT.pct((PT.num('units')-be)/PT.num('units')*100):'—');
+  PT.set('verdict', contrib<=0
+    ? 'Price is at or below variable cost: every sale loses money and volume makes it worse. Fix price or cost first.'
+    : (profit>=0 ? 'Above break-even. Check the margin of safety — that is your cushion against a slow month.'
+                 : 'Below break-even at current volume. The gap closes with price, variable cost, fixed cost, or volume — in that order of speed.'));
+}
+PT.live(calc);
+
+</script>
+</body>
+</html>

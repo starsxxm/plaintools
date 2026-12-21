@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Restaurant Menu Food Cost Calculator (Free)</title>
+<meta name="description" content="Free food cost calculator for restaurants: add ingredient costs per serving, waste and packaging, and see food cost percentage, margin, and the menu price needed to hit your target.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Restaurant Menu Food Cost Calculator (Free)">
+<meta property="og:description" content="Free food cost calculator for restaurants: add ingredient costs per serving, waste and packaging, and see food cost percentage, margin, and the menu price needed to hit your target.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav class="nav">
+<a class="brand" href="../index.html">Plain<span>Tools</span></a>
+<a href="../index.html#tools">All tools</a>
+<a href="../index.html#free-pilot">Free pilot</a>
+<a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit $39</a>
+</nav></div></header>
+<main><div class="wrap">
+<span class="tag">Restaurants</span>
+<h1>Restaurant menu food cost calculator</h1>
+<p class="lede">A dish can sell all night and still lose money. Cost it properly — ingredients, waste and packaging — then see the price your target food-cost percentage actually requires.</p>
+<div class="tool"><section class="panel"><h2>One dish</h2>
+<label for="dish">Dish name</label><input id="dish" type="text" value="Chicken sandwich plate">
+<label for="ing1">Ingredient 1 cost per serving ($)</label><input id="ing1" type="number" step="0.01" inputmode="decimal" value="1.85"><label for="ing2">Ingredient 2 cost per serving ($)</label><input id="ing2" type="number" step="0.01" inputmode="decimal" value="0.62"><label for="ing3">Ingredient 3 cost per serving ($)</label><input id="ing3" type="number" step="0.01" inputmode="decimal" value="0.48"><label for="ing4">Ingredient 4 cost per serving ($)</label><input id="ing4" type="number" step="0.01" inputmode="decimal" value="0.35"><label for="ing5">Ingredient 5 cost per serving ($)</label><input id="ing5" type="number" step="0.01" inputmode="decimal" value="0.22">
+<label for="waste">Waste &amp; spoilage (%)</label><input id="waste" type="number" value="8" step="0.5" inputmode="decimal"><div class="hint">Trim, over-portioning, spoilage. 5–10% is common.</div>
+<label for="pack">Packaging / disposables per serving ($)</label><input id="pack" type="number" value="0.45" step="0.01" inputmode="decimal"><div class="hint">To-go box, wrap, napkins. 0 for dine-in only.</div>
+<label for="price">Current menu price ($)</label><input id="price" type="number" value="14.95" step="0.05" inputmode="decimal">
+<label for="target">Target food cost (%)</label><input id="target" type="number" value="30" step="0.5" inputmode="decimal"><div class="hint">Many independents aim for 28–32%.</div>
+<label for="sold">Servings sold per week</label><input id="sold" type="number" value="120" step="any" inputmode="decimal">
+</section><section class="panel"><h2>The numbers</h2>
+<div class="big" id="fc">—</div>
+<table><tr><td>Ingredient cost</td><td id="r-ing">—</td></tr><tr><td>With waste</td><td id="r-waste">—</td></tr><tr><td>True cost per serving</td><td id="r-true">—</td></tr><tr><td>Food cost at current price</td><td id="r-fc">—</td></tr><tr><td>Gross margin per serving</td><td id="r-margin">—</td></tr><tr class="total"><td>Price needed for target food cost</td><td id="r-needed">—</td></tr><tr><td>Weekly gross profit at current price</td><td id="r-week">—</td></tr><tr><td>Weekly gain if repriced to target</td><td id="r-gain">—</td></tr></table>
+<p class="hint" id="verdict"></p>
+</section></div>
+<section><h2>Food cost percentage, explained simply</h2>
+<p>Food cost % = true cost per serving ÷ menu price. At 30%, a $15 dish may cost $4.50 all-in.
+The trap is costing from the invoice price alone: waste, over-portioning and packaging routinely
+add 10–20% on top of raw ingredients. Cost your top ten sellers first — they decide the month —
+and re-cost whenever a supplier price moves more than a few percent. If the needed price looks
+un-sellable, shrink the portion, swap an ingredient, or retire the dish; quietly absorbing it is
+the one option that never works.</p></section>
+<section class="cta"><h2>Want this done for your whole list, not one row at a time?</h2>
+<p>These calculators handle one case. The real time sink is the spreadsheet behind it — every
+customer, car, dish or listing. We run small free pilots: you send an anonymized file
+(names and account numbers removed), we return the finished table within 48 hours, and you tell
+us honestly whether it was useful. No subscription pitch, no obligation.</p>
+<a class="btn" href="../index.html#free-pilot">See how the free pilot works</a>
+<a class="btn secondary" href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">Self-hosting? VPS Toolkit — $39</a></section>
+<section class="faq"><h2>Common questions</h2><details><summary>What is a good food cost percentage for a restaurant?</summary><p>Many independent restaurants target 28–32% food cost, with prime cost (food + labor) under roughly 60–65% of sales. Fine dining can run higher food cost if labor and pricing support it.</p></details><details><summary>Should packaging count in food cost?</summary><p>For takeout-heavy menus, yes — boxes and disposables are a per-serving cost just like ingredients. Leaving them out understates true cost by $0.30–$0.80 per order.</p></details><details><summary>How often should I re-cost my menu?</summary><p>Re-cost top sellers monthly, and any dish immediately when a key ingredient&#x27;s invoice price moves more than about 5%.</p></details></section>
+<section><h2>Related free tools</h2><ul class="related"><li><a href="../tools/break-even-calculator.html">Break-even calculator</a><p>Covers needed per day to cover fixed costs.</p></li><li><a href="../tools/hourly-rate-calculator.html">Hourly rate calculator</a><p>Price your own time into the business.</p></li><li><a href="../tools/lawn-care-quote-calculator.html">Lawn care quote calculator</a><p>Per-visit pricing for service routes.</p></li></ul></section>
+</div></main>
+<footer><div class="wrap">
+<nav><a href="../index.html">Home</a><a href="../index.html#tools">All free tools</a>
+<a href="../index.html#free-pilot">Free pilot</a><a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit ($39)</a></nav>
+<p>Estimates only — fees, rates and rules change, so check the current numbers with the platform
+or provider before you decide. Nothing you type here leaves your browser: every calculator on
+this site runs locally, with no account and no tracking of your inputs. Not affiliated with
+Turo, eBay, Etsy or any other platform named on these pages.</p>
+</div></footer>
+<script src="../assets/tools.js"></script>
+<script>
+
+function calc(){
+  var ing=0; for(var i=1;i<=5;i++) ing+=PT.num('ing'+i);
+  var withWaste=ing*(1+PT.num('waste')/100);
+  var trueCost=withWaste+PT.num('pack');
+  var price=PT.num('price'), target=PT.num('target');
+  var fc=price>0?trueCost/price*100:0;
+  var needed=target>0?trueCost/(target/100):0;
+  document.getElementById('fc').innerHTML=PT.pct(fc)+' <small>food cost</small>';
+  PT.cls('fc', fc<=target);
+  PT.set('r-ing',PT.money(ing)); PT.set('r-waste',PT.money(withWaste));
+  PT.set('r-true',PT.money(trueCost)); PT.set('r-fc',PT.pct(fc));
+  PT.set('r-margin',PT.money(price-trueCost)+' ('+PT.pct(price>0?(price-trueCost)/price*100:0)+')');
+  PT.set('r-needed',PT.money(needed));
+  PT.set('r-week',PT.money((price-trueCost)*PT.num('sold')));
+  PT.set('r-gain',PT.money(Math.max(0,(needed-price))*PT.num('sold')));
+  PT.set('verdict', fc<=target
+    ? 'This dish is inside your target. Re-cost it when supplier prices move — a 10% ingredient jump can quietly erase the margin.'
+    : 'This dish runs hot. Repricing to '+PT.money(needed)+', trimming the portion, or swapping one ingredient are the three honest levers.');
+}
+PT.live(calc);
+
+</script>
+</body>
+</html>

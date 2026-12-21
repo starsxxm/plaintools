@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freelancer Hourly Rate Calculator (Free)</title>
+<meta name="description" content="Free hourly rate calculator for freelancers and contractors: target income, billable hours, expenses and taxes in — required hourly and day rate out.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Freelancer Hourly Rate Calculator (Free)">
+<meta property="og:description" content="Free hourly rate calculator for freelancers and contractors: target income, billable hours, expenses and taxes in — required hourly and day rate out.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav class="nav">
+<a class="brand" href="../index.html">Plain<span>Tools</span></a>
+<a href="../index.html#tools">All tools</a>
+<a href="../index.html#free-pilot">Free pilot</a>
+<a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit $39</a>
+</nav></div></header>
+<main><div class="wrap">
+<span class="tag">Freelancers</span>
+<h1>Freelancer hourly rate calculator</h1>
+<p class="lede">Employees get paid for holidays, sick days and meetings. You do not. Work backwards from the income you need and the hours you can actually bill.</p>
+<div class="tool"><section class="panel"><h2>Your year</h2>
+<label for="income">Target take-home income ($/year)</label><input id="income" type="number" value="72000" step="1000" inputmode="decimal">
+<label for="expenses">Business expenses ($/year)</label><input id="expenses" type="number" value="6500" step="100" inputmode="decimal"><div class="hint">Software, insurance, equipment, accountant.</div>
+<label for="tax">Taxes &amp; self-employment costs (%)</label><input id="tax" type="number" value="22" step="1" inputmode="decimal"><div class="hint">Rough effective rate on gross. Adjust to your situation.</div>
+<label for="weeks">Working weeks per year</label><input id="weeks" type="number" value="46" step="1" inputmode="decimal"><div class="hint">52 minus holidays, vacation, sick days.</div>
+<label for="hours">Hours worked per week</label><input id="hours" type="number" value="40" step="1" inputmode="decimal">
+<label for="billable">Billable share of those hours (%)</label><input id="billable" type="number" value="60" step="5" inputmode="decimal"><div class="hint">The rest is sales, admin, email. 50–70% is typical.</div>
+</section><section class="panel"><h2>Charge at least</h2>
+<div class="big" id="rate">—</div>
+<table><tr><td>Gross revenue needed / year</td><td id="r-gross">—</td></tr><tr><td>Billable hours / year</td><td id="r-hours">—</td></tr><tr class="total"><td>Required hourly rate</td><td id="r-rate">—</td></tr><tr><td>Day rate (8h)</td><td id="r-day">—</td></tr><tr><td>Weekly revenue needed</td><td id="r-week">—</td></tr><tr><td>If you bill 10% fewer hours</td><td id="r-fewer">—</td></tr></table>
+<p class="hint" id="verdict"></p>
+</section></div>
+<section><h2>The billable-hours trap</h2>
+<p>The classic mistake is dividing a salary by 2,080 hours. Freelancers bill only a fraction of
+their working time — proposals, invoicing, marketing and gaps between projects are unpaid — and
+they fund their own taxes, insurance and time off. That is why a sustainable freelance rate is
+often 1.8–2.5× the equivalent employee hourly wage. If the required rate looks un-sellable in your
+market, the levers are real ones: raise the billable share (productize, retainers), cut expenses,
+or pick a market that pays — not quietly billing below cost and hoping volume fixes it.</p></section>
+<section class="cta"><h2>Want this done for your whole list, not one row at a time?</h2>
+<p>These calculators handle one case. The real time sink is the spreadsheet behind it — every
+customer, car, dish or listing. We run small free pilots: you send an anonymized file
+(names and account numbers removed), we return the finished table within 48 hours, and you tell
+us honestly whether it was useful. No subscription pitch, no obligation.</p>
+<a class="btn" href="../index.html#free-pilot">See how the free pilot works</a>
+<a class="btn secondary" href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">Self-hosting? VPS Toolkit — $39</a></section>
+<section class="faq"><h2>Common questions</h2><details><summary>Why is a freelance rate so much higher than a salary?</summary><p>Because it must cover unpaid time (sales, admin, gaps), self-employment taxes, insurance, equipment and time off. Dividing salary by 2,080 hours ignores all of that.</p></details><details><summary>What billable percentage should I assume?</summary><p>Many solo freelancers bill 50–70% of working hours. Track two honest weeks before assuming 80% — most people are surprised.</p></details><details><summary>Should I charge hourly or per project?</summary><p>Use the hourly rate as your floor either way: estimate project hours, multiply, then price the outcome. If a fixed price implies billing below your floor, renegotiate scope, not your rate.</p></details></section>
+<section><h2>Related free tools</h2><ul class="related"><li><a href="../tools/break-even-calculator.html">Break-even calculator</a><p>Sales needed to cover fixed costs.</p></li><li><a href="../tools/lawn-care-quote-calculator.html">Lawn care quote calculator</a><p>Route pricing with drive time counted.</p></li><li><a href="../tools/vps-cost-audit.html">VPS cost audit calculator</a><p>Trim the server bill behind your projects.</p></li></ul></section>
+</div></main>
+<footer><div class="wrap">
+<nav><a href="../index.html">Home</a><a href="../index.html#tools">All free tools</a>
+<a href="../index.html#free-pilot">Free pilot</a><a href="https://www.creem.io/product/prod_3s11n71Vl1iO6g6b0tY7bn" rel="noopener">VPS Toolkit ($39)</a></nav>
+<p>Estimates only — fees, rates and rules change, so check the current numbers with the platform
+or provider before you decide. Nothing you type here leaves your browser: every calculator on
+this site runs locally, with no account and no tracking of your inputs. Not affiliated with
+Turo, eBay, Etsy or any other platform named on these pages.</p>
+</div></footer>
+<script src="../assets/tools.js"></script>
+<script>
+
+function calc(){
+  var gross=(PT.num('income')+PT.num('expenses'))/(1-PT.num('tax')/100);
+  var hours=PT.num('weeks')*PT.num('hours')*PT.num('billable')/100;
+  var rate=hours>0?gross/hours:0;
+  document.getElementById('rate').innerHTML=PT.money(rate)+' <small>/ hour</small>';
+  PT.cls('rate',rate>0);
+  PT.set('r-gross',PT.money(gross)); PT.set('r-hours',Math.round(hours)+' h');
+  PT.set('r-rate',PT.money(rate)); PT.set('r-day',PT.money(rate*8));
+  PT.set('r-week',PT.money(PT.num('weeks')>0?gross/PT.num('weeks'):0));
+  PT.set('r-fewer',PT.money(hours>0?gross/(hours*0.9):0)+' / hour needed');
+  PT.set('verdict','Quote above this line, not at it: it assumes every billable hour sells. A 10–20% buffer turns a plan into a living.');
+}
+PT.live(calc);
+
+</script>
+</body>
+</html>
